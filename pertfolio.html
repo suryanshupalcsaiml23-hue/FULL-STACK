@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SURYANSHU PAL — Portfolio</title>
+  <style>
+    :root { --max: 1100px; }
+    html { box-sizing: border-box; }
+    *, *::before, *::after { box-sizing: inherit; }
+    body { margin: 0; font: 16px/1.6 system-ui, sans-serif; color: #222; background: #fafafa; }
+    .wrap { max-width: var(--max); margin: 0 auto; padding: 1rem; }
+    header, main, footer { display: block; }
+    header { background: #ffffff; border-bottom: 1px solid #e5e5e5; }
+    header .wrap { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 1rem; }
+    header h1 { font-size: 1.8rem; margin: .25rem 0; }
+    nav ul { list-style: none; margin: 0; padding: 0; display: flex; gap: .75rem; }
+    nav a { text-decoration: none; padding: .5rem .75rem; border-radius: .5rem; background: #f0f0f0; color: inherit; }
+    nav a:hover { background: #e4e4e4; }
+    section { padding: 1.25rem 0; border-bottom: 1px solid #eee; }
+    .profile { display: grid; grid-template-columns: 160px 1fr; gap: 1rem; align-items: start; }
+    .profile img { width: 160px; height: 160px; border-radius: 50%; object-fit: cover; border: 3px solid #eaeaea; }
+    .profile figcaption { text-align: center; font-weight: 600; margin-top: .5rem; }
+    .pill-list { display: flex; flex-wrap: wrap; gap: .5rem; padding: 0; list-style: none; }
+    .pill-list li { padding: .35rem .6rem; border: 1px solid #e2e2e2; border-radius: 999px; background: #fff; }
+    table { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid #e5e5e5; }
+    caption { caption-side: top; padding: .75rem; font-weight: 600; text-align: left; }
+    th, td { border: 1px solid #e5e5e5; padding: .5rem .6rem; }
+    thead th { background: #f6f6f6; }
+    tbody tr:nth-child(even) { background: #fcfcfc; }
+    footer { background: #ffffff; border-top: 1px solid #e5e5e5; color: #555; text-align:center; padding:1rem 0; }
+    @media (max-width: 700px) { .profile { grid-template-columns: 1fr; text-align: center; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div>
+        <h1>SURYANSHU PAL</h1>
+        <p>Front-End Developer · Age 22</p>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="#timetable">Timetable</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <section id="about">
+      <h2>About Me</h2>
+      <div class="profile">
+        <figure>
+          <img src="WhatsApp Image 2025-08-20 at 09.21.11_b1f9c87b.jpg" alt="Photo of SURYANSHU PAL" />
+          <figcaption>SURYANSHU PAL</figcaption>
+        </figure>
+        <article>
+          <p>I am a 22-year-old aspiring front-end developer, passionate about semantic HTML, clean CSS, and interactive JavaScript.</p>
+          <p>Currently pursuing B.Tech in Computer Science Engineering with specialization in AIML and IoT.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <article>
+        <h3>B.Tech CSE (AIML & IoT)</h3>
+        <p><em>Currently Pursuing</em></p>
+      </article>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul class="pill-list">
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+      </ul>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <address>
+        <p><strong>SURYANSHU PAL</strong></p>
+        <p>Phone: <a href="tel:+919140535183">9140535183</a></p>
+      </address>
+    </section>
+
+    <section id="timetable">
+      <h2>Weekly Academic Timetable</h2>
+      <table>
+        <caption>Semester Timetable</caption>
+        <thead>
+          <tr>
+            <th scope="col">Time</th>
+            <th scope="col">Mon</th>
+            <th scope="col">Tue</th>
+            <th scope="col">Wed</th>
+            <th scope="col">Thu</th>
+            <th scope="col">Fri</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">09:00–10:00</th>
+            <td>HTML Basics</td>
+            <td>CSS Styling</td>
+            <td>JavaScript Intro</td>
+            <td>AIML Concepts</td>
+            <td>IoT Applications</td>
+          </tr>
+          <tr>
+            <th scope="row">10:00–11:00</th>
+            <td>CSS Layouts</td>
+            <td>JavaScript DOM</td>
+            <td>AIML Lab</td>
+            <td>IoT Lab</td>
+            <td>—</td>
+          </tr>
+          <tr>
+            <th scope="row">11:00–12:00</th>
+            <td>—</td>
+            <td>Web Standards</td>
+            <td>—</td>
+            <td>Design Thinking</td>
+            <td>—</td>
+          </tr>
+          <tr>
+            <th scope="row">12:00–13:00</th>
+            <td colspan="5">Lunch Break</td>
+          </tr>
+          <tr>
+            <th scope="row">13:00–14:00</th>
+            <td>Mini Project</td>
+            <td>—</td>
+            <td>Mini Project</td>
+            <td>—</td>
+            <td>—</td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <td colspan="6">Note: Schedule subject to change.</td>
+          </tr>
+        </tfoot>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 SURYANSHU PAL</p>
+  </footer>
+</body>
+</html>
